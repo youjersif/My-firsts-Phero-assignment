@@ -151,7 +151,31 @@ justify-content: flex-start;
 align-items: flex-start;
 gap: 80;
 padding: 120px 120px 30px 120px;
+}
+#note .card {
+   
+display: flex;
+gap: 24px;
+padding: 24px;
+}
+#note .card-dash {
+     max-width: 322px;
+    height: 300px;
+    align-items: center;
+}
+#note .card-dash img {
+background: rgba(249, 85, 85, 1);
+max-width: 60px;
+height: 60px;
 
+}
+#note .card-dash h3 {
+color: rgba(0, 25, 49, 1);
+font-size: 24px;
+font-weight: 600;
+align-items: center;
+
+text-align: center;
 
 }
 .footer-container {
